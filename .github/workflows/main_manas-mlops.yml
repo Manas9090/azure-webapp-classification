@@ -7,7 +7,7 @@ name: Build and deploy Python app to Azure Web App - manas-mlops
 on:
   push:
     branches:
-      - main
+      - 'main'
   workflow_dispatch:
 
 jobs:
@@ -63,9 +63,9 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_AB17F523B7314468BE180CEABD71C140 }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_3DA6508AD0F442578738BB710D231A51 }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_BCBF11C6439B4ED6BB99321155A93B43 }}
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_1E934CFFBFED447DAA6633376E6C4F7C }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_5361AFA3548D433CB889584CAD87BFBE }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_9D8C03D115A846BAA4587743A141B272 }}
 
       - name: 'Deploy to Azure Web App'
         uses: azure/webapps-deploy@v3
